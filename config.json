@@ -1,0 +1,27 @@
+{
+  "model": {
+    "embed_size": 128,
+    "hidden_size": 256,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "training": {
+    "seq_len": 64,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "epochs": 20,
+    "gradient_clip": 5.0
+  },
+  "data": {
+    "train_file": "data.txt",
+    "validation_split": 0.1
+  },
+  "device": {
+    "use_cuda": true,
+    "num_workers": 0
+  },
+  "save": {
+    "model_path": "edith.pth",
+    "checkpoint_every": 5
+  }
+}
